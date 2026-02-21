@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+
+# Secret and credential artifacts
+.streamlit/secrets.toml
+secrets.*
+credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.kdbx
